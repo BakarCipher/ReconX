@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE nmaprun>
+<nmaprun scanner="nmap">
+ <host><status state="up" reason="syn-ack"/><address addr="127.0.0.1" addrtype="ipv4"/>
+  <ports><port protocol="tcp" portid="8080"><state state="open" reason="syn-ack"/>
+   <service name="http" product="Test HTTP fixture" version="1.0" method="probed" conf="10"/>
+  </port><port protocol="tcp" portid="8081"><state state="closed" reason="conn-refused"/></port></ports>
+ </host><runstats><finished exit="success"/></runstats>
+</nmaprun>
